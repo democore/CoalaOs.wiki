@@ -22,7 +22,7 @@ fncoala_stopChatty =
 };
 call fncoala_startChatty;
 ```
-Note, that the methods have to be called like this (fncoala_start**Chatty** and fncoala_stop**Chatty**).
+Note, that the methods have to be called like this (fncoala_start**Chatty** and fncoala_stop**Chatty**), so CoalaOs knows the start and endname of your program.
 
 The CoalaOs will call "[parameters, processid, filename] execVM 'CoalaOsChatty.sqf'" once you open it in the Explorer.
 
