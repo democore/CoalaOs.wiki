@@ -8,7 +8,7 @@ Open it and add the following code:
 _processId = _this select 1;
 _fileName = _this select 2;
 
-fncoala_start**Chatty** = 
+fncoala_startChatty = 
 {
 	_width = 40;
 	_height = 25;
@@ -16,11 +16,11 @@ fncoala_start**Chatty** =
 	[_programWindow select 0, _processId, "processID"] call fnCoala_addVariableToControl;
 };
 
-fncoala_stop**Chatty** = 
+fncoala_stopChatty = 
 {
 
 };
-call fncoala_start**Chatty**;
+call fncoala_startChatty;
 ```
 
 The CoalaOs will call "[parameters, processid, filename] execVM 'CoalaOsChatty.sqf'" once you open it in the Explorer.
