@@ -10,7 +10,10 @@ _fileName = _this select 2;
 
 fncoala_startChatty = 
 {
-
+	_width = 40;
+	_height = 25;
+	_programWindow = [0,0,_width,_height, _fileName] call fnCoala_DrawWindow;
+	[_programWindow select 0, _processId, "processID"] call fnCoala_addVariableToControl;
 };
 
 fncoala_stopChatty = 
