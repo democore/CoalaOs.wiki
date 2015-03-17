@@ -15,14 +15,21 @@ fncoala_startChatty =
 };
 ```
 
-This would create a window and add a "RscEdit" to it.
+This would create a window and add a "RscEdit" to it. 
 
+***
+
+
+This adds "RscEdit" (Text Input) to the Screen with the Text "Test" written in it. The x,y,w,h don't matter, because we set these, when we add the rsc to the window.
 ```Javascript
 _textInput = ["RscEdit", "Test", 0,0,0,0] call addCtrl;
 ```
-This adds "RscEdit" (Text Input) to the Screen with the Text "Test" written in it.
+
+
+***
 
 But in order to add this rsc to our window, we have to call this line:
 ```Javascript
 [_programWindow select 0, _textInput, [1, _height - (2 + 1.5), _width - 6, 1.5]] call fnCoala_addControlToWindow;
 ```
+Here we set the x, y, w, h.
