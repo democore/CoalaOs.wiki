@@ -48,11 +48,10 @@ coala_FileSystem = [
 ```
 
 In Detail:
-1. "Chatty.exe", -> The displayed filename
-1. 1, -> File Id
-1. 0, -> Parent Folder Id
-1. [], -> Child files
-1. 0, -> Is a Folder
-1. "CoalaOs\Programs\CoalaOsChatty.sqf", -> Filepath to your sourcecode
-1. "exe", -> Type of File (To display correct icon)
-1. "Chatty" -> The XYZ for the coalaos_startXYZ and coalaos_stopXYZ
+* "Chatty.exe", -> The displayed filename
+* 1, -> File Id
+* 0, -> Parent Folder Id
+* [], -> Child files
+* 0, -> Is a Folder
+* "CoalaOs\Programs\CoalaOsChatty.sqf", -> Filepath to your sourcecode
+* "Chatty" -> The XYZ for the coalaos_startXYZ and coalaos_stopXYZ
