@@ -21,6 +21,8 @@ This would create a window and add a "RscEdit" to it.
 
 
 This adds "RscEdit" (Text Input) to the Screen with the Text "Test" written in it. The x,y,w,h don't matter, because we set these, when we add the rsc to the window.
+
+The returned variable is the created control.
 ```Javascript
 _textInput = ["RscEdit", "Test", 0,0,0,0] call addCtrl;
 ```
