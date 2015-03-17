@@ -28,7 +28,7 @@ The CoalaOs will call "[parameters, processid, filename] execVM 'CoalaOsChatty.s
 This will result in calling fncoala_startChatty. Now you can write your code in this method.
 
 If you need to do any cleanup, use the fncoala_stopChatty method.
-
+Once your program is closed, CoalaOs will take care of removing all the RSC's you created, so you only need to clean stuff like Vehicles you spawned etc.
 
 ***
 
