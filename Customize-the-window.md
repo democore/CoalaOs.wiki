@@ -37,4 +37,4 @@ But in order to add this rsc to our window, we have to call this line:
 ```Javascript
 [_programWindow select 0, _textInput, [1, _height - (2 + 1.5), _width - 6, 1.5]] call fnCoala_addControlToWindow;
 ```
-Here we set the x, y, w, h.
+Here we set the x, y, w, h relative to the given window.
