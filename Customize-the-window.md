@@ -1,1 +1,28 @@
-#todo
+So, lets say that you have created your program and want to add custom UI to it.
+
+Its pretty straight foreward:
+
+```Javascript
+fncoala_startChatty = 
+{
+	_width = 40;
+	_height = 25;
+	_programWindow = [0,0,_width,_height, _fileName] call fnCoala_DrawWindow;
+	[_programWindow select 0, _processId, "processID"] call fnCoala_addVariableToControl;
+	
+	_textInput = ["RscEdit", "Test", 0,0,0,0] call addCtrl;
+	[_programWindow select 0, _textInput, [1, _height - (2 + 1.5), _width - 6, 1.5]] call fnCoala_addControlToWindow;
+};
+```
+
+This would create a window and add a "RscEdit" to it.
+
+```Javascript
+_textInput = ["RscEdit", "Test", 0,0,0,0] call addCtrl;
+```
+This adds "RscEdit" (Text Input) to the Screen with the Text "Test" written in it.
+
+But in order to add this rsc to our window, we have to call this line:
+```Javascript
+[_programWindow select 0, _textInput, [1, _height - (2 + 1.5), _width - 6, 1.5]] call fnCoala_addControlToWindow;
+```
