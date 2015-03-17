@@ -54,4 +54,5 @@ In Detail:
 * [], -> Child files
 * 0, -> Is a Folder
 * "CoalaOs\Programs\CoalaOsChatty.sqf", -> Filepath to your sourcecode
+* "exe", -> Filetype (to display correct icon)
 * "Chatty" -> The XYZ for the coalaos_startXYZ and coalaos_stopXYZ
