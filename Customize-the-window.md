@@ -5,9 +5,12 @@ Its pretty straight foreward:
 ```Javascript
 fncoala_startChatty = 
 {
+	//Declare width and height
 	_width = 40;
 	_height = 25;
+	//create the window
 	_programWindow = [0,0,_width,_height, _fileName] call fnCoala_DrawWindow;
+	//add the process id to the window, so the coalaOs knows which processId belongs to the Window
 	[_programWindow select 0, _processId, "processID"] call fnCoala_addVariableToControl;
 	
 	_textInput = ["RscEdit", "Test", 0,0,0,0] call addCtrl;
