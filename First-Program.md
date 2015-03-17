@@ -1,14 +1,14 @@
 First of all, you need to know the Name for your program.
-Lets call our testprogram "Chatty".
+Lets call our testprogram "**Chatty**".
 
-Now, in the Programs Folder create a new SQF file called "CoalaOsChatty.sqf".
+Now, in the Programs Folder create a new SQF file called "CoalaOs**Chatty**.sqf".
 Open it and add the following code:
 
 ```javascript
 _processId = _this select 1;
 _fileName = _this select 2;
 
-fncoala_startChatty = 
+fncoala_start**Chatty** = 
 {
 	_width = 40;
 	_height = 25;
@@ -16,11 +16,11 @@ fncoala_startChatty =
 	[_programWindow select 0, _processId, "processID"] call fnCoala_addVariableToControl;
 };
 
-fncoala_stopChatty = 
+fncoala_stop**Chatty** = 
 {
 
 };
-call fncoala_startChatty;
+call fncoala_start**Chatty**;
 ```
 
 The CoalaOs will call "[parameters, processid, filename] execVM 'CoalaOsChatty.sqf'" once you open it in the Explorer.
