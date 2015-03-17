@@ -43,6 +43,17 @@ In our example, this would do the job.
 ```Javascript
 coala_FileSystem = [
 	["C:", 0, 0, [1], 1],
-	["Chatty.exe", 21, 0, [], 0, "CoalaOs\Programs\CoalaOsChatty.sqf", "exe", "Chatty"]
+	["Chatty.exe", 1, 0, [], 0, "CoalaOs\Programs\CoalaOsChatty.sqf", "exe", "Chatty"]
 ];
 ```
+
+In Detail:
+["Chatty.exe", -> The displayed filename
+1, -> File Id
+0, -> Parent Folder Id
+[], -> Child files
+0, -> Is a Folder
+"CoalaOs\Programs\CoalaOsChatty.sqf", -> Filepath to your sourcecode
+"exe", -> Type of File (To display correct icon)
+"Chatty" -> The XYZ for the coalaos_startXYZ and coalaos_stopXYZ
+]
