@@ -25,3 +25,20 @@ The CoalaOs will call "[parameters, processid, filename] execVM 'CoalaOsChatty.s
 This will result in calling fncoala_startChatty. Now you can write your code in this method.
 
 If you need to do any cleanup, use the fncoala_stopChatty method.
+
+
+***
+
+Now, you need to tell CoalaOs, that your program exists.
+To do so, open the "CoalaOsFileStructure.sqf".
+
+In the "coala_FileSystem" Array, we declerate the filesystem of the OS.
+This means, that you have to **add your program to this array**.
+
+In our example, this would do the job.
+```Javascript
+coala_FileSystem = [
+	["C:", 0, 0, [1], 1],
+	["Chatty.exe", 21, 0, [], 0, "CoalaOs\Programs\CoalaOsChatty.sqf", "exe", "Chatty"]
+];
+```
