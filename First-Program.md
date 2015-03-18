@@ -10,6 +10,7 @@ _fileName = _this select 2;
 
 fncoala_startChatty = 
 {
+	//gets called when program is started
 	_width = 40;
 	_height = 25;
 	_programWindow = [0,0,_width,_height, _fileName] call fnCoala_DrawWindow;
@@ -18,7 +19,7 @@ fncoala_startChatty =
 
 fncoala_stopChatty = 
 {
-
+	//gets called when program is closed
 };
 call fncoala_startChatty;
 ```
