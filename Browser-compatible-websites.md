@@ -21,6 +21,7 @@ To give you an example of a working page, this is how I made the standart homepa
 		
 		<p align="center">
 			Legion HQ Server<br>
+			<a href="any.html">Link to another page!</a>
 		</p>
 	</body>
 
@@ -28,3 +29,5 @@ To give you an example of a working page, this is how I made the standart homepa
 ```
 
 You can use images, href's and other basic html stuff. I did not test css, so no Idea if it works but I don't think so.
+
+While I did some tests on the html capacities, I discovered that the compelte browser goes blank, one your page exceeds the limits of the Window. So keep it in mind if that happens.
