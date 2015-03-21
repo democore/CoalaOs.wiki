@@ -22,7 +22,6 @@ To give you an example of a working page, this is how I made the standart homepa
 		
 		<p align="center">
 			Legion HQ Server<br>
-			<!--<a href="Molos.html">Hotzone landing - Spotrep</a>-->
 		</p>
 	</body>
 
