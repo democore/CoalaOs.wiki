@@ -10,7 +10,6 @@ To give you an example of a working page, this is how I made the standart homepa
 
 	<head>
 		<meta http-equiv="Content-Type" content="text/html; charset=windows-1250">
-		<!--<title></title>-->
 	</head>
 
 	<body bgcolor="#FFFFFF">
@@ -27,3 +26,5 @@ To give you an example of a working page, this is how I made the standart homepa
 
 </html>
 ```
+
+You can use images, href's and other basic html stuff. I did not test css, so no Idea if it works but I don't think so.
